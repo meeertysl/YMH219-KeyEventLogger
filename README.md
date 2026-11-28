@@ -63,8 +63,8 @@ KeyEventLogger/
 ```
 
 ## Ekran Görüntüleri
-![Kayıt sırasında](docs/ekran1.png)
-![Kayıt dosyası](docs/ekran2.png)
+![Kayıt sırasında](KeyEventLogger/ekran1.png)
+![Kayıt dosyası](KeyEventLogger/ekran2.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Yalnızca uygulama penceresi odaktayken çalışır; bu bilinçli bir güvenlik tercihidir.
